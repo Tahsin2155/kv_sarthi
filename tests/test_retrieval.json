@@ -1,0 +1,182 @@
+[
+ {
+  "q": "what time do we have to reach school",
+  "expected": "School start time"
+ },
+ {
+  "q": "how many classes are there in a day",
+  "expected": "Period duration"
+ },
+ {
+  "q": "how many minutes is lunch",
+  "expected": "Lunch break"
+ },
+ {
+  "q": "is saturday off",
+  "expected": "Saturday schedule"
+ },
+ {
+  "q": "do timings change in winter",
+  "expected": "Summer and winter schedule"
+ },
+ {
+  "q": "tiffin time",
+  "expected": "Lunch break"
+ },
+ {
+  "q": "prayer time in the morning",
+  "expected": "Morning assembly"
+ },
+ {
+  "q": "kitne baje chhutti hoti hai",
+  "expected": "School closing time"
+ },
+ {
+  "q": "second saturday holiday",
+  "expected": "Saturday schedule"
+ },
+ {
+  "q": "where can i find the holiday list",
+  "expected": "Holidays and vacations"
+ },
+ {
+  "q": "when are the summer vacations",
+  "expected": "Holidays and vacations"
+ },
+ {
+  "q": "which subjects does science stream have",
+  "expected": "Science stream subjects (Class 11-12)"
+ },
+ {
+  "q": "is commerce offered in 11th",
+  "expected": "Streams in Class 11-12"
+ },
+ {
+  "q": "what do we study in class 10",
+  "expected": "Classes 9 and 10 subjects"
+ },
+ {
+  "q": "can i learn sanskrit",
+  "expected": "Third language options"
+ },
+ {
+  "q": "is biology optional",
+  "expected": "Science stream subjects (Class 11-12)"
+ },
+ {
+  "q": "is ai taught in class 9",
+  "expected": "Classes 9 and 10 subjects"
+ },
+ {
+  "q": "i want to change my stream",
+  "expected": "Subject choice and stream change"
+ },
+ {
+  "q": "when is the first pre board",
+  "expected": "Pre-Board exams"
+ },
+ {
+  "q": "pb2 kab hai",
+  "expected": "Pre-Board exams"
+ },
+ {
+  "q": "where is the cbse date sheet",
+  "expected": "CBSE Board exams"
+ },
+ {
+  "q": "how many marks to pass",
+  "expected": "Marking scheme and passing marks"
+ },
+ {
+  "q": "how to get my answer sheet rechecked",
+  "expected": "Re-evaluation"
+ },
+ {
+  "q": "when do half yearly exams happen",
+  "expected": "Half-yearly exam"
+ },
+ {
+  "q": "when is the parents teacher meeting",
+  "expected": "Results, report cards and PTM"
+ },
+ {
+  "q": "practical marks",
+  "expected": "Practical exams and project marks"
+ },
+ {
+  "q": "how many days can i keep a library book",
+  "expected": "Library"
+ },
+ {
+  "q": "fine for late book return",
+  "expected": "Library"
+ },
+ {
+  "q": "does school have bus facility",
+  "expected": "Transport / school bus"
+ },
+ {
+  "q": "is there a nurse in school",
+  "expected": "Medical room"
+ },
+ {
+  "q": "which labs are there",
+  "expected": "Laboratories"
+ },
+ {
+  "q": "how many computers in cs lab",
+  "expected": "Computer lab"
+ },
+ {
+  "q": "can i read in the library",
+  "expected": "Library"
+ },
+ {
+  "q": "is there a canteen",
+  "expected": "Canteen"
+ },
+ {
+  "q": "does the school have a football ground",
+  "expected": "Sports and playground"
+ },
+ {
+  "q": "libary timming",
+  "expected": "Library"
+ },
+ {
+  "q": "labratory experiments",
+  "expected": "Laboratories"
+ },
+ {
+  "q": "what should i wear",
+  "expected": "Uniform"
+ },
+ {
+  "q": "are mobile phones allowed",
+  "expected": "Mobile phones"
+ },
+ {
+  "q": "minimum attendance needed",
+  "expected": "Attendance requirement"
+ },
+ {
+  "q": "what if i get hurt",
+  "expected": "Medical room"
+ },
+ {
+  "q": "chemistry practical lab",
+  "expected": "Laboratories"
+ },
+ {
+  "q": "physical education ground",
+  "expected": "Sports and playground"
+ },
+ {
+  "q": "library book issue rules",
+  "expected": "Library"
+ },
+ {
+  "q": "exam result card",
+  "expected": "Results, report cards and PTM"
+ }
+]

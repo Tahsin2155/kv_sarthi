@@ -1,0 +1,94 @@
+{
+ "greeting": [
+  "hello there",
+  "good morning sarthi",
+  "hey",
+  "namaste sarthi",
+  "hi sarthi"
+ ],
+ "thanks_bye": [
+  "thanks sarthi",
+  "bye bye",
+  "thank you very much",
+  "dhanyavaad",
+  "okay thanks see you"
+ ],
+ "about_bot": [
+  "what are you",
+  "what should i ask you",
+  "can you help me with school stuff",
+  "what is kv sarthi",
+  "who built you"
+ ],
+ "timings": [
+  "when does the school get over",
+  "what time is the lunch break",
+  "school ka time kya hai",
+  "when does assembly start",
+  "what is the period length",
+  "what time do classes begin",
+  "is saturday a full day",
+  "interval kab hota hai"
+ ],
+ "subjects": [
+  "which subjects can i choose in class 11",
+  "is commerce available",
+  "what are the subjects in pcm",
+  "can i study ai in class 12",
+  "what electives are there",
+  "kya humanities stream hai",
+  "are hindi and english compulsory"
+ ],
+ "exams": [
+  "when does the pre board start",
+  "how many marks are practicals",
+  "what is the date of boards",
+  "when are the half yearly papers",
+  "exam kab se shuru hai",
+  "what are the passing criteria",
+  "when will the datesheet be released",
+  "how many tests are held in a year"
+ ],
+ "facilities": [
+  "does school have a library",
+  "is there a science lab",
+  "what games can we play at school",
+  "is there any bus facility",
+  "do you have a canteen",
+  "which clubs are there",
+  "is there a computer room",
+  "school mein playground hai kya"
+ ],
+ "rules": [
+  "is uniform mandatory",
+  "how much attendance do i need",
+  "can i bring my phone to school",
+  "how to take leave",
+  "what if i reach school late",
+  "do we need to carry id card",
+  "what are the discipline rules",
+  "kya mobile allowed hai"
+ ],
+ "contact": [
+  "what is the phone number of the school office",
+  "who is the principal of the school",
+  "where is the school",
+  "school ka email kya hai",
+  "how do i contact the school",
+  "what are the office hours",
+  "give me some information about the school",
+  "what is the affiliation number",
+  "does kv dalgaon have a youtube page",
+  "when was kv dalgaon established"
+ ],
+ "out_of_scope": [
+  "tell me something funny",
+  "who is the president of america",
+  "help me with my maths homework",
+  "what is the price of gold",
+  "how do i cook rice",
+  "who won the ipl",
+  "what is machine learning",
+  "write a poem for me"
+ ]
+}

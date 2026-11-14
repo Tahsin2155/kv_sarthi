@@ -1,0 +1,480 @@
+{
+ "school": {
+  "name": "PM SHRI KV 210 CoBRA CRPF Dalgaon, Assam",
+  "about": "PM SHRI Kendriya Vidyalaya, run by Kendriya Vidyalaya Sangathan under the Ministry of Education, Government of India. It started working in 2019 with 130 students. It serves children of transferable Central Government employees, including Defence and Para-military personnel",
+  "address": "Kendriya Vidyalaya 210 CoBRA CRPF, Dalgaon, Near Dalgaon Agriculture Office, PIN 784116, Assam",
+  "phone": "03713-299928",
+  "email": "kv210cobra2019@gmail.com",
+  "website": "https://210cobracrpf.kvs.ac.in/",
+  "principal": "Rinju Mani Kalita",
+  "office_hours": "8:20 AM to 2:10 PM on all school working days, for both students and parents (visit during school hours to solve issues and queries)",
+  "kv_code": "2399",
+  "cbse_affiliation_no": "200151",
+  "cbse_school_code": "39705",
+  "social_media": "Facebook: https://www.facebook.com/kvdalgaon/ , X: @kvdalgaon , YouTube: @kv210cobradalgaon9"
+ },
+ "timings": [
+  {
+   "name": "Morning assembly",
+   "aliases": [
+    "assembly",
+    "prayer"
+   ],
+   "details": "8:00 AM to 8:20 AM"
+  },
+  {
+   "name": "School start time",
+   "aliases": [
+    "start",
+    "begin",
+    "open",
+    "reporting time",
+    "reach school"
+   ],
+   "details": "8:00 AM (same in summer and winter)"
+  },
+  {
+   "name": "Period duration",
+   "aliases": [
+    "period",
+    "periods",
+    "class duration"
+   ],
+   "details": "Each period is 40 minutes; there are 8 periods a day"
+  },
+  {
+   "name": "Lunch break",
+   "aliases": [
+    "lunch",
+    "recess",
+    "interval",
+    "tiffin",
+    "break"
+   ],
+   "details": "11:00 AM to 11:30 AM (30 minutes)"
+  },
+  {
+   "name": "School closing time",
+   "aliases": [
+    "closing",
+    "end",
+    "ends",
+    "dismissal",
+    "off",
+    "over",
+    "chhutti",
+    "close",
+    "closes"
+   ],
+   "details": "2:10 PM (same in summer and winter)"
+  },
+  {
+   "name": "Saturday schedule",
+   "aliases": [
+    "saturday",
+    "half day"
+   ],
+   "details": "There is school on Saturdays, but every 2nd Saturday of the month is a holiday"
+  },
+  {
+   "name": "Summer and winter schedule",
+   "aliases": [
+    "summer",
+    "winter",
+    "season"
+   ],
+   "details": "Timings are the same in summer and winter: 8:00 AM to 2:10 PM"
+  },
+  {
+   "name": "Holidays and vacations",
+   "aliases": [
+    "holiday",
+    "holidays",
+    "vacation",
+    "vacations",
+    "summer vacation",
+    "winter vacation",
+    "diary",
+    "holiday list"
+   ],
+   "details": "The holiday list is published online by the school and by the regional office, and is also printed in the student diary. (The exact summer and winter vacation months are not in the school facts.). The school website also has a Calendar of Activities page: https://210cobracrpf.kvs.ac.in/en/calendar-of-activities/"
+  }
+ ],
+ "subjects": [
+  {
+   "name": "Classes 9 and 10 subjects",
+   "aliases": [
+    "class 9",
+    "class 10",
+    "9th",
+    "10th",
+    "ninth",
+    "tenth",
+    "class ix",
+    "class x",
+    "sst",
+    "social science"
+   ],
+   "details": "Six compulsory subjects, no optional subjects: Social Science (SST), Science, English, Hindi or Sanskrit (either one), Mathematics, and Artificial Intelligence (AI)"
+  },
+  {
+   "name": "Streams in Class 11-12",
+   "aliases": [
+    "stream",
+    "streams",
+    "science",
+    "commerce",
+    "humanities",
+    "arts",
+    "pcm",
+    "pcb"
+   ],
+   "details": "Only the Science stream is offered for now"
+  },
+  {
+   "name": "Science stream subjects (Class 11-12)",
+   "aliases": [
+    "science stream",
+    "subjects",
+    "physics",
+    "chemistry",
+    "biology",
+    "computer science",
+    "cs",
+    "maths",
+    "mathematics",
+    "english core",
+    "compulsory",
+    "optional",
+    "elective",
+    "combination",
+    "combinations",
+    "pcmcs"
+   ],
+   "details": "Compulsory for all Science students: English Core, Physics, Chemistry. Optional subjects to choose from: Mathematics + Computer Science/Biology + Hindi (either one)"
+  },
+  {
+   "name": "Third language options",
+   "aliases": [
+    "third language",
+    "regional language",
+    "sanskrit",
+    "language",
+    "languages",
+    "2nd language",
+    "3rd language"
+   ],
+   "details": "The school offers a third language in addition to English and Hindi. Options: the regional (local) language, or Sanskrit (language and its culture)"
+  },
+  {
+   "name": "Subject choice and stream change",
+   "aliases": [
+    "stream change",
+    "change subject",
+    "change stream",
+    "subject change"
+   ],
+   "details": "TODO"
+  }
+ ],
+ "exams": [
+  {
+   "name": "Unit tests / periodic tests",
+   "aliases": [
+    "unit test",
+    "periodic test",
+    "pt1",
+    "pt2",
+    "test",
+    "tests"
+   ],
+   "details": "TODO"
+  },
+  {
+   "name": "Half-yearly exam",
+   "aliases": [
+    "half yearly",
+    "half-yearly",
+    "halfyearly"
+   ],
+   "details": "TODO"
+  },
+  {
+   "name": "Pre-Board exams",
+   "aliases": [
+    "pre-board",
+    "preboard",
+    "pre board",
+    "preboards",
+    "pb1",
+    "pb2",
+    "pre board exam",
+    "pre board exams",
+    "preboard exams"
+   ],
+   "details": "Class 12 Pre-Board 1 (PB1) is on 16 November and Pre-Board 2 (PB2) is on 7 December"
+  },
+  {
+   "name": "CBSE Board exams",
+   "aliases": [
+    "board",
+    "boards",
+    "cbse",
+    "final exam",
+    "datesheet",
+    "date sheet",
+    "exam date",
+    "exam dates"
+   ],
+   "details": "The official CBSE Class 10 and 12 Boards datesheet is here: https://www.cbse.gov.in/cbsenew/documents/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf"
+  },
+  {
+   "name": "Practical exams and project marks",
+   "aliases": [
+    "practical",
+    "practicals",
+    "project",
+    "internal",
+    "viva",
+    "theory"
+   ],
+   "details": "TODO"
+  },
+  {
+   "name": "Marking scheme and passing marks",
+   "aliases": [
+    "marks",
+    "marking",
+    "passing",
+    "pass",
+    "grading",
+    "weightage",
+    "passing marks"
+   ],
+   "details": "Passing marks: 33% of total marks. (The theory/practical/internal marks split is not in the school facts.)"
+  },
+  {
+   "name": "Re-evaluation",
+   "aliases": [
+    "re-evaluation",
+    "reevaluation",
+    "re evaluation",
+    "recheck",
+    "rechecking",
+    "revaluation",
+    "verification"
+   ],
+   "details": "For board exams, re-evaluation is done by CBSE (check the official CBSE website). For school exams, the student can request the subject teacher for re-evaluation."
+  },
+  {
+   "name": "Results, report cards and PTM",
+   "aliases": [
+    "result",
+    "results",
+    "report card",
+    "report cards",
+    "ptm",
+    "parent teacher meeting"
+   ],
+   "details": "TODO"
+  }
+ ],
+ "facilities": [
+  {
+   "name": "Library",
+   "aliases": [
+    "library",
+    "books",
+    "reading room",
+    "late fine",
+    "fine",
+    "library card",
+    "issue book",
+    "return book",
+    "borrow"
+   ],
+   "details": "The library has textbooks, reference books, storybooks, novels, newspapers and magazines. It is open during regular school hours. Students borrow books with their library card and must return them within 14 days; the late fine is Rs. 5 per day. Students can read inside the library with permission from the librarian/library teacher, and can use the reading space for studying and reading."
+  },
+  {
+   "name": "Laboratories",
+   "aliases": [
+    "lab",
+    "labs",
+    "laboratory",
+    "physics lab",
+    "chemistry lab",
+    "biology lab",
+    "atal tinkering lab",
+    "tinkering lab",
+    "atal"
+   ],
+   "details": "The school has four laboratories: Physics Lab (electricity, optics, mechanics and other experiments), Chemistry Lab (chemical experiments and practicals), Biology Lab (specimens, slides, structures and processes), and Computer Science (CS) Lab (computer-based learning, programming and practicals). Students use them during scheduled practical classes with their subject teachers' guidance. The school does not have an Atal Tinkering Lab"
+  },
+  {
+   "name": "Computer lab",
+   "aliases": [
+    "computer lab",
+    "computers",
+    "internet",
+    "wifi",
+    "cs lab",
+    "computer science lab"
+   ],
+   "details": "The school has a Computer Science (CS) Lab for computer-based learning, programming and practical activities, used during scheduled practical classes. (The number of computers, internet access and usage timings are not in the school facts.). According to the school website there is one computer lab"
+  },
+  {
+   "name": "Sports and playground",
+   "aliases": [
+    "sports",
+    "playground",
+    "ground",
+    "games",
+    "cricket",
+    "football",
+    "pe",
+    "volleyball"
+   ],
+   "details": "The school has playgrounds where students play sports such as cricket, volleyball and football"
+  },
+  {
+   "name": "Canteen",
+   "aliases": [
+    "canteen",
+    "food",
+    "snacks",
+    "mess"
+   ],
+   "details": "TODO"
+  },
+  {
+   "name": "Auditorium / activity hall",
+   "aliases": [
+    "auditorium",
+    "hall",
+    "activity room"
+   ],
+   "details": "TODO"
+  },
+  {
+   "name": "Medical room",
+   "aliases": [
+    "medical",
+    "doctor",
+    "first aid",
+    "sick room",
+    "infirmary"
+   ],
+   "details": "A medical room and first aid are available in school. There is no nurse or doctor. In an emergency the student is taken to the nearest hospital."
+  },
+  {
+   "name": "Transport / school bus",
+   "aliases": [
+    "bus",
+    "transport",
+    "van"
+   ],
+   "details": "The school does not provide transportation or school buses. Students and parents must arrange their own transport to and from school."
+  },
+  {
+   "name": "Clubs, NCC, Scouts and activities",
+   "aliases": [
+    "club",
+    "clubs",
+    "ncc",
+    "scouts",
+    "guides",
+    "activities",
+    "cca",
+    "scout",
+    "olympiad",
+    "olympiads",
+    "excursion",
+    "student council",
+    "youth parliament",
+    "fun day",
+    "exhibition"
+   ],
+   "details": "Scout and Guides activities are held from time to time. NCC has not been allotted to the school. The school website lists these activity areas: Sports, Education Excursion, Olympiads, Exhibitions (NCSC/Science), Ek Bharat Shrestha Bharat, Art and Craft, Fun Day, Youth Parliament and Student Council"
+  },
+  {
+   "name": "E-classrooms (smart classrooms)",
+   "aliases": [
+    "e-classroom",
+    "e classroom",
+    "eclassroom",
+    "smart class",
+    "smart classroom",
+    "smart classrooms",
+    "projector",
+    "projectors",
+    "interactive panel",
+    "interactive panels",
+    "digital classroom"
+   ],
+   "details": "The school has ten e-classrooms: interactive panels are installed in two classrooms and projectors in the other eight. The school is working towards making all classrooms e-classrooms (as listed on the school website)"
+  }
+ ],
+ "rules": [
+  {
+   "name": "Uniform",
+   "aliases": [
+    "uniform",
+    "dress",
+    "dress code",
+    "shoes",
+    "tie"
+   ],
+   "details": "TODO"
+  },
+  {
+   "name": "Attendance requirement",
+   "aliases": [
+    "attendance",
+    "75",
+    "absent"
+   ],
+   "details": "TODO"
+  },
+  {
+   "name": "Mobile phones",
+   "aliases": [
+    "mobile",
+    "phone",
+    "phones",
+    "cell"
+   ],
+   "details": "TODO"
+  },
+  {
+   "name": "Leave and late arrival",
+   "aliases": [
+    "leave",
+    "late",
+    "late arrival",
+    "application",
+    "sick leave"
+   ],
+   "details": "TODO"
+  },
+  {
+   "name": "ID card and gate pass",
+   "aliases": [
+    "id card",
+    "identity",
+    "gate pass",
+    "gate"
+   ],
+   "details": "TODO"
+  },
+  {
+   "name": "Discipline and conduct",
+   "aliases": [
+    "discipline",
+    "conduct",
+    "rules",
+    "punishment"
+   ],
+   "details": "TODO"
+  }
+ ]
+}
