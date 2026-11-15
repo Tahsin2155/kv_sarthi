@@ -2,16 +2,8 @@
  "greeting": [
   "hello there",
   "good morning sarthi",
-  "hey",
   "namaste sarthi",
   "hi sarthi"
- ],
- "thanks_bye": [
-  "thanks sarthi",
-  "bye bye",
-  "thank you very much",
-  "dhanyavaad",
-  "okay thanks see you"
  ],
  "about_bot": [
   "what are you",
@@ -24,7 +16,6 @@
   "when does the school get over",
   "what time is the lunch break",
   "school ka time kya hai",
-  "when does assembly start",
   "what is the period length",
   "what time do classes begin",
   "is saturday a full day",
@@ -71,11 +62,8 @@
  ],
  "contact": [
   "what is the phone number of the school office",
-  "who is the principal of the school",
   "where is the school",
-  "school ka email kya hai",
   "how do i contact the school",
-  "what are the office hours",
   "give me some information about the school",
   "what is the affiliation number",
   "does kv dalgaon have a youtube page",
@@ -90,5 +78,14 @@
   "who won the ipl",
   "what is machine learning",
   "write a poem for me"
+ ],
+ "goodbye": [
+  "see you tomorrow",
+  "bye sarthi"
+ ],
+ "thanks": [
+  "thanks sarthi",
+  "dhanyavaad",
+  "okay thanks see you"
  ]
 }

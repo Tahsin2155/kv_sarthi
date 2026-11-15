@@ -94,3 +94,9 @@ def test_contact_replies_pick_the_right_fields():
     assert "39705" in r and "03713" not in r
     r = ask(bot, "tell me about the school")
     assert "2019" in r and "130 students" in r
+
+
+def test_goodbye_and_thanks_get_different_replies():
+    bot = offline()
+    assert ask(bot, "bye").startswith("Bye!")
+    assert ask(bot, "thank you").startswith("You're welcome")

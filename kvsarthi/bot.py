@@ -30,6 +30,7 @@ class KVSarthi:
         self.classifier = classifier or IntentClassifier()
         self.gemini = gemini or GeminiClient()
         self.force_offline = force_offline
+        self.followup_confidence = config.FOLLOWUP_CONFIDENCE
         self.facts = knowledge.to_prompt_text(self.kb)
         self.retriever = Retriever(self.kb)
 
@@ -43,7 +44,7 @@ class KVSarthi:
         state.update_entities(entities.extract(message))
         intent, conf = self.classifier.predict(message)
         if (state.last_intent and is_followup(message)
-                and (intent == UNKNOWN or conf < config.FOLLOWUP_CONFIDENCE)):
+                and (intent == UNKNOWN or conf < self.followup_confidence)):
             intent = state.last_intent          # "and chemistry?" -> same topic
         context = state.summary()
 

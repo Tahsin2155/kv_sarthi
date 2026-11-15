@@ -17,24 +17,6 @@
   "नमस्ते",
   "हेलो"
  ],
- "thanks_bye": [
-  "thanks",
-  "thank you",
-  "thanks a lot",
-  "ok thanks",
-  "bye",
-  "goodbye",
-  "see you",
-  "dhanyavad",
-  "shukriya",
-  "thank you so much",
-  "great thanks",
-  "ok bye",
-  "that helps thanks",
-  "cool thanks",
-  "धन्यवाद",
-  "शुक्रिया"
- ],
  "about_bot": [
   "who are you",
   "what is your name",
@@ -247,5 +229,29 @@
   "explain blockchain",
   "how do i lose weight",
   "tell me a story"
+ ],
+ "goodbye": [
+  "bye",
+  "goodbye",
+  "see you",
+  "ok bye",
+  "good night",
+  "catch you later",
+  "alvida",
+  "i have to go now"
+ ],
+ "thanks": [
+  "thanks",
+  "thank you",
+  "thanks a lot",
+  "ok thanks",
+  "dhanyavad",
+  "shukriya",
+  "thank you so much",
+  "great thanks",
+  "that helps thanks",
+  "cool thanks",
+  "धन्यवाद",
+  "शुक्रिया"
  ]
 }

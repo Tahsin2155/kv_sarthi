@@ -14,8 +14,14 @@ from .config import CONFIDENCE_THRESHOLD, DATA_DIR
 UNKNOWN = "unknown"
 
 
+# "school" is in almost every question, so it carries no information about the
+# topic (same reason it is a stop word in retriever.py).
+DOMAIN_STOP_WORDS = {"school", "schools"}
+
+
 def normalize(text: str) -> str:
-    return re.sub(r"[^a-z0-9\u0900-\u097f\s]", " ", text.lower()).strip()
+    text = re.sub(r"[^a-z0-9\u0900-\u097f\s]", " ", text.lower())
+    return " ".join(w for w in text.split() if w not in DOMAIN_STOP_WORDS)
 
 
 def build_pipeline() -> Pipeline:
@@ -28,22 +34,41 @@ def build_pipeline() -> Pipeline:
     ])
 
 
-def load_examples(path: Path | None = None) -> tuple[list[str], list[str]]:
-    with open(path or DATA_DIR / "intents.json", encoding="utf-8") as f:
-        data = json.load(f)
+TRAINING_FILES = ["intents.json", "synthetic_train.json", "team_questions.json"]
+
+
+def load_examples(paths: list[Path] | None = None) -> tuple[list[str], list[str]]:
+    """Training questions: starter set + synthetic examples + the teammates' questions."""
+    paths = paths or [DATA_DIR / f for f in TRAINING_FILES]
     X, y = [], []
-    for intent, examples in data.items():
-        for e in examples:
-            X.append(normalize(e))
-            y.append(intent)
+    for path in paths:
+        if not Path(path).exists():
+            continue
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        for intent, examples in data.items():
+            if intent.startswith("_"):      # metadata such as "_note"
+                continue
+            for e in examples:
+                X.append(normalize(e))
+                y.append(intent)
     return X, y
 
 
 class IntentClassifier:
-    def __init__(self, examples_path: Path | None = None, threshold: float = CONFIDENCE_THRESHOLD):
+    def __init__(self, example_files: list[Path] | None = None, threshold: float = CONFIDENCE_THRESHOLD):
         self.threshold = threshold
-        X, y = load_examples(examples_path)
+        X, y = load_examples(example_files)
         self.pipeline = build_pipeline().fit(X, y)
+
+    @classmethod
+    def from_examples(cls, questions: list[str], intents: list[str],
+                      threshold: float = CONFIDENCE_THRESHOLD) -> "IntentClassifier":
+        """Train on an explicit list of (question, intent) pairs, e.g. one cross-validation fold."""
+        obj = cls.__new__(cls)
+        obj.threshold = threshold
+        obj.pipeline = build_pipeline().fit([normalize(q) for q in questions], intents)
+        return obj
 
     def predict(self, text: str) -> tuple[str, float]:
         """Returns (intent, confidence). Intent is 'unknown' below threshold."""

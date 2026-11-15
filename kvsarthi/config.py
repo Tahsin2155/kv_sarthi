@@ -10,7 +10,7 @@ DATA_DIR = ROOT / "data"
 
 # Fastest / cheapest current Gemini model. School Q&A over a small fact sheet
 # does not need a big model. Override with KVSARTHI_MODEL in .env if needed.
-DEFAULT_MODEL = "gemini-3.1-flash-lite"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 
 # Below this classifier confidence, the offline bot says it is unsure.
 CONFIDENCE_THRESHOLD = 0.30

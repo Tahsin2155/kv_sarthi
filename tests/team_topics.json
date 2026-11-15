@@ -1,0 +1,20 @@
+{
+ "1": {"name": "Saying hi to the bot", "intent": "greeting", "expect": ["Hi! I'm KV Sarthi"]},
+ "2": {"name": "Saying bye", "intent": "goodbye", "expect": ["Bye"]},
+ "3": {"name": "Saying thanks", "intent": "thanks", "expect": ["You're welcome"]},
+ "4": {"name": "Asking what the bot can do", "intent": "about_bot", "expect": ["I'm KV Sarthi, a school chatbot"]},
+ "5": {"name": "School start/end time (summer, winter, Saturday)", "intent": "timings", "expect": ["School start time", "School closing time", "Summer and winter schedule", "Saturday schedule"]},
+ "6": {"name": "Assembly, lunch break, period length", "intent": "timings", "expect": ["Morning assembly", "Period duration", "Lunch break"]},
+ "7": {"name": "Holidays and vacations", "intent": "timings", "expect": ["Holidays and vacations"]},
+ "8": {"name": "Office hours, school phone/email/address", "intent": "contact", "expect": ["PM SHRI KV 210"]},
+ "9": {"name": "Subjects in class 9 and 10", "intent": "subjects", "expect": ["Classes 9 and 10 subjects"]},
+ "10": {"name": "Streams and subjects in class 11 and 12", "intent": "subjects", "expect": ["Streams in Class 11-12", "Science stream subjects"]},
+ "11": {"name": "Exam dates (unit tests, pre-boards, boards)", "intent": "exams", "expect": ["Pre-Board exams", "CBSE Board exams", "Unit tests", "Half-yearly"]},
+ "12": {"name": "Exam pattern, marks split, passing marks", "intent": "exams", "expect": ["Marking scheme and passing marks", "Practical exams and project marks"]},
+ "13": {"name": "Results, report cards, PTM, re-evaluation", "intent": "exams", "expect": ["Results, report cards and PTM", "Re-evaluation"]},
+ "14": {"name": "Library", "intent": "facilities", "expect": ["Library"]},
+ "15": {"name": "Labs (science and computer)", "intent": "facilities", "expect": ["Laboratories", "Computer lab"]},
+ "16": {"name": "Sports and playground", "intent": "facilities", "expect": ["Sports and playground"]},
+ "17": {"name": "School bus / transport", "intent": "facilities", "expect": ["Transport / school bus"]},
+ "18": {"name": "Medical room / first aid", "intent": "facilities", "expect": ["Medical room"]}
+}

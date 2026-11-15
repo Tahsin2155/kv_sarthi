@@ -16,9 +16,10 @@ from pathlib import Path
 
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
 
-from kvsarthi import knowledge
+from kvsarthi import crossval, knowledge
 from kvsarthi.classifier import IntentClassifier
 from kvsarthi.retriever import CONTENT_SECTIONS, MIN_SCORE, Retriever
+
 
 ROOT = Path(__file__).parent
 RESULTS = ROOT / "results"
@@ -96,8 +97,14 @@ def evaluate_retrieval() -> str:
     return "\n".join(lines)
 
 
+def evaluate_cross_validation() -> str:
+    """6-fold cross-validation on the teammates' questions. See kvsarthi/crossval.py."""
+    return crossval.to_markdown(crossval.run())
+
+
 if __name__ == "__main__":
     for filename, text in (("eval_classifier.md", evaluate_classifier()),
-                           ("eval_retrieval.md", evaluate_retrieval())):
+                           ("eval_retrieval.md", evaluate_retrieval()),
+                           ("eval_crossval.md", evaluate_cross_validation())):
         save(filename, text)
         print(text, "\n")

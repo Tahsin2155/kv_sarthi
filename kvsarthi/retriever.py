@@ -33,9 +33,11 @@ school schools
 RELATIVE_CUTOFF = 0.70
 # Below this best score we say we are not sure.
 MIN_SCORE = 0.08
-# A question word that exactly matches a fact's name or alias is strong evidence,
-# so such facts get a flat bonus on top of the similarity score.
-KEYWORD_BONUS = 0.20
+# A question word that exactly matches a fact's name or alias is strong evidence.
+# The bonus grows with the keyword's length (longer = more specific, e.g.
+# "vacation" beats "start") up to a cap.
+BONUS_PER_CHAR = 0.02
+MAX_KEYWORD_BONUS = 0.20
 # If the intent classifier agrees with a fact's section, boost its score.
 INTENT_BOOST = 1.15
 
@@ -80,8 +82,9 @@ class Retriever:
         scores = (w + c) / 2
         hits = []
         for (section, item), sc in zip(self.entries, scores):
-            if K.match_score(item, query) > 0:      # exact keyword/alias found
-                sc += KEYWORD_BONUS
+            matched = K.match_score(item, query)      # length of longest keyword found
+            if matched:
+                sc += min(MAX_KEYWORD_BONUS, BONUS_PER_CHAR * matched)
             if section_hint and section == section_hint:
                 sc *= INTENT_BOOST
             hits.append(Hit(section, item, float(sc)))

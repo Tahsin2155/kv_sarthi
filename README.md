@@ -24,5 +24,15 @@ Edit `data/knowledge.json` (school facts + aliases). Anything still `TODO` is tr
 ## Test and evaluate
 ```
 python -m pytest -q
-python evaluate.py        # classifier metrics -> results/eval_classifier.md, retrieval vs keyword baseline -> results/eval_retrieval.md
+python evaluate.py        # -> results/eval_classifier.md, eval_retrieval.md, eval_crossval.md
+python tools/prepare_team_questions.py   # rebuilds data/team_questions.json from the teammates' questions
 ```
+
+## About the data and evaluation
+- `data/intents.json`: starter training questions, written by the AI assistant (Claude).
+- `data/synthetic_train.json`: extra AI-written paraphrases for the small categories (hi, bye, thanks, what can you do). **Synthetic. Training only, never used for testing.**
+- `tests/team_questions_all.json`: about 230 questions the teammates wrote for 18 topics (`tests/team_topics.json` lists each topic's intent and the facts a good answer must contain). `python tools/prepare_team_questions.py` turns them into the training file `data/team_questions.json` used by the final bot.
+- Evaluation is **6-fold cross-validation** on the teammates' questions (`kvsarthi/crossval.py`): each question is tested exactly once; each round trains on about 67%, tunes two settings on 17% (validation) and scores the remaining 17% (test). Results: `results/eval_crossval.md`.
+- Honest limit: the knowledge-base aliases were improved after looking at some of these questions, so the "answer correct" figure is a little optimistic.
+- `tests/test_questions.json` and `tests/test_retrieval.json` are the assistant's own development checks.
+- `tests/test_data_integrity.py` fails if a test question is ever found in the training data.

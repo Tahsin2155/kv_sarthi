@@ -130,8 +130,10 @@ def respond(intent: str, message: str, state, kb: dict, retriever: Retriever | N
     name = kb["school"]["name"]
     if intent == "greeting":
         return f"Hi! I'm KV Sarthi, your guide to {name}. You can ask me about:\n\n{TOPICS}"
-    if intent == "thanks_bye":
+    if intent == "thanks":
         return "You're welcome! Ask me anything about school anytime."
+    if intent == "goodbye":
+        return "Bye! Come back anytime you have a question about school."
     if intent == "about_bot":
         return f"I'm KV Sarthi, a school chatbot. I can help with:\n\n{TOPICS}"
     if intent == "out_of_scope":

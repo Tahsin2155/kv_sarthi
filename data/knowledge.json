@@ -29,7 +29,9 @@
     "begin",
     "open",
     "reporting time",
-    "reach school"
+    "reach school",
+    "shuru",
+    "baje"
    ],
    "details": "8:00 AM (same in summer and winter)"
   },
@@ -64,7 +66,9 @@
     "over",
     "chhutti",
     "close",
-    "closes"
+    "closes",
+    "khatam",
+    "chutti"
    ],
    "details": "2:10 PM (same in summer and winter)"
   },
@@ -95,7 +99,14 @@
     "summer vacation",
     "winter vacation",
     "diary",
-    "holiday list"
+    "holiday list",
+    "chutti",
+    "chhutti",
+    "chuttiyan",
+    "chhuttiyan",
+    "closed",
+    "off day",
+    "upcoming holidays"
    ],
    "details": "The holiday list is published online by the school and by the regional office, and is also printed in the student diary. (The exact summer and winter vacation months are not in the school facts.). The school website also has a Calendar of Activities page: https://210cobracrpf.kvs.ac.in/en/calendar-of-activities/"
   }
@@ -249,7 +260,15 @@
     "pass",
     "grading",
     "weightage",
-    "passing marks"
+    "passing marks",
+    "pattern",
+    "exam pattern",
+    "paper pattern",
+    "marks split",
+    "marks distribution",
+    "distribution",
+    "divided",
+    "division"
    ],
    "details": "Passing marks: 33% of total marks. (The theory/practical/internal marks split is not in the school facts.)"
   },
@@ -362,7 +381,19 @@
     "doctor",
     "first aid",
     "sick room",
-    "infirmary"
+    "infirmary",
+    "tabiyat",
+    "kharab",
+    "sick",
+    "ill",
+    "unwell",
+    "hurt",
+    "injury",
+    "injured",
+    "fever",
+    "nurse",
+    "dawai",
+    "ilaj"
    ],
    "details": "A medical room and first aid are available in school. There is no nurse or doctor. In an emergency the student is taken to the nearest hospital."
   },
