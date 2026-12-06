@@ -1,0 +1,2 @@
+# One line-ending style in the repo, so diffs do not show every file as changed
+* text=auto eol=lf

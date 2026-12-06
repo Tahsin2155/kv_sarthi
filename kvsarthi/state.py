@@ -1,5 +1,7 @@
 from dataclasses import dataclass, field
 
+MAX_STORED_TURNS = 40   # Gemini only sees the last few (config.HISTORY_TURNS); no need to keep more
+
 
 @dataclass
 class ChatState:
@@ -14,6 +16,7 @@ class ChatState:
 
     def add(self, role: str, text: str):
         self.history.append((role, text))
+        del self.history[:-MAX_STORED_TURNS]
 
     def update_entities(self, ents: dict):
         for k in ("class_level", "subject", "exam"):

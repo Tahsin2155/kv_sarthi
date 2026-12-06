@@ -10,7 +10,7 @@ DATA_DIR = ROOT / "data"
 
 # Fastest / cheapest current Gemini model. School Q&A over a small fact sheet
 # does not need a big model. Override with KVSARTHI_MODEL in .env if needed.
-DEFAULT_MODEL = "gemini-3.5-flash-lite"
+DEFAULT_MODEL = "gemini-3.1-flash-lite"
 
 # Below this classifier confidence, the offline bot says it is unsure.
 CONFIDENCE_THRESHOLD = 0.30
@@ -25,6 +25,7 @@ HISTORY_TURNS = 8        # past messages sent to Gemini (as a transcript in the 
 # 'low' keeps answers fast; change here if needed.
 THINKING_LEVEL = "low"
 GEMINI_TIMEOUT_MS = 8_000
+GEMINI_ATTEMPTS = 2         # total tries per question (SDK retries timeouts / 5xx once)
 
 
 def model_name() -> str:

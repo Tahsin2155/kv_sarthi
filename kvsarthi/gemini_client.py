@@ -9,6 +9,9 @@ Design choices:
   history (offline turns would otherwise be missing from a server-side chain).
 - system_instruction and generation_config are interaction-scoped, so they are
   sent on every call.
+- Retries: the SDK retries once (config.GEMINI_ATTEMPTS = 2 tries in total) on
+  timeouts and 5xx errors and never on 4xx (wrong key, bad request). We do not
+  add a second retry loop on top, so the offline fallback starts quickly.
 """
 from datetime import date
 
@@ -67,7 +70,8 @@ class GeminiClient:
             from google import genai
             from google.genai import types
 
-            opts = {"timeout": config.GEMINI_TIMEOUT_MS}
+            opts = {"timeout": config.GEMINI_TIMEOUT_MS,
+                    "retry_options": types.HttpRetryOptions(attempts=config.GEMINI_ATTEMPTS)}
             if self.base_url:
                 opts["base_url"] = self.base_url
             self._client = genai.Client(api_key=self.api_key,
@@ -82,24 +86,16 @@ class GeminiClient:
             system = SYSTEM_PROMPT.format(
                 today=date.today().strftime("%A, %d %B %Y"),
                 context=context or "none", facts=facts)
-            last_err = None
-            for _ in range(2):  # one retry
-                try:
-                    interaction = client.interactions.create(
-                        model=self.model,
-                        system_instruction=system,
-                        input=build_input(message, history),
-                        generation_config={"thinking_level": config.THINKING_LEVEL},
-                        store=False,
-                    )
-                    text = (interaction.output_text or "").strip()
-                    if text:
-                        return text
-                    last_err = "empty response"
-                except Exception as e:  # network, quota, timeout...
-                    last_err = str(e)
-            raise GeminiUnavailable(last_err or "unknown error")
-        except GeminiUnavailable:
-            raise
-        except Exception as e:
-            raise GeminiUnavailable(str(e))
+            interaction = client.interactions.create(
+                model=self.model,
+                system_instruction=system,
+                input=build_input(message, history),
+                generation_config={"thinking_level": config.THINKING_LEVEL},
+                store=False,
+            )
+            text = (interaction.output_text or "").strip()
+        except Exception as e:  # network, quota, timeout, bad key...
+            raise GeminiUnavailable(str(e)) from e
+        if not text:
+            raise GeminiUnavailable("empty response")
+        return text

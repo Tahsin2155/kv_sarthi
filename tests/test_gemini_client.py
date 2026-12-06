@@ -40,7 +40,7 @@ def make_server(reply_text="Lunch is at 11:00 AM.", status=200):
 def test_request_shape_and_parsing():
     srv, seen = make_server()
     try:
-        g = GeminiClient(api_key="k", model="gemini-3.5-flash-lite",
+        g = GeminiClient(api_key="k", model="gemini-3.1-flash-lite",
                          base_url=f"http://127.0.0.1:{srv.server_port}")
         out = g.ask("when is lunch?", [("user", "hi"), ("assistant", "hello")],
                     "FACTS HERE", "class 12")
@@ -49,7 +49,7 @@ def test_request_shape_and_parsing():
     assert out == "Lunch is at 11:00 AM."
     path, headers, body = seen[0]
     assert "interactions" in path
-    assert body["model"] == "gemini-3.5-flash-lite"
+    assert body["model"] == "gemini-3.1-flash-lite"
     assert body["store"] is False
     assert "FACTS HERE" in body["system_instruction"] and "class 12" in body["system_instruction"]
     assert body["generation_config"] == {"thinking_level": "low"}
@@ -70,14 +70,26 @@ def test_empty_reply_raises():
         srv.shutdown()
 
 
-def test_server_error_raises_unavailable():
-    srv, _ = make_server(status=500)
+def test_server_error_raises_unavailable_after_one_retry():
+    srv, seen = make_server(status=500)
     try:
         g = GeminiClient(api_key="k", base_url=f"http://127.0.0.1:{srv.server_port}")
         with pytest.raises(GeminiUnavailable):
             g.ask("hi", [], "f", "")
     finally:
         srv.shutdown()
+    assert len(seen) == 2          # 5xx may be temporary: tried twice, not more
+
+
+def test_bad_request_or_key_is_not_retried():
+    srv, seen = make_server(status=403)
+    try:
+        g = GeminiClient(api_key="wrong", base_url=f"http://127.0.0.1:{srv.server_port}")
+        with pytest.raises(GeminiUnavailable):
+            g.ask("hi", [], "f", "")
+    finally:
+        srv.shutdown()
+    assert len(seen) == 1          # 4xx will not change on a retry: go offline at once
 
 
 def test_build_input_without_history():

@@ -4,7 +4,7 @@ import re
 SUBJECTS = {
     "physics": ["physics"], "chemistry": ["chemistry", "chem"],
     "maths": ["maths", "math", "mathematics"],
-    "computer science": ["computer science", "cs", "computer"],
+    "computer science": ["computer science", "cs"],
     "english": ["english"], "hindi": ["hindi"], "biology": ["biology", "bio"],
     "ai": ["ai", "artificial intelligence"],
     "physical education": ["physical education", "pe"],
@@ -19,7 +19,11 @@ EXAMS = {
     "practical": ["practical", "practicals"],
 }
 CLASS_RE = re.compile(
-    r"\b(?:class|std|grade|cls)\s*(11|12|xi|xii)\b|\b(11|12)th\b|\b(xii|xi)\b", re.I)
+    r"\b(?:class|std|grade|cls)\s*(10|11|12|9|xii|xi|ix|x)\b"   # \"class 10\", \"class x\"
+    r"|\b(9|10|11|12)th\b"                                       # \"10th\"
+    r"|\b(xii|xi|ix)\b",                                         # bare roman numerals (not \"x\")
+    re.I)
+ROMAN = {"ix": "9", "x": "10", "xi": "11", "xii": "12"}
 
 
 def _find(table: dict, text: str):
@@ -36,5 +40,5 @@ def extract(text: str) -> dict:
     m = CLASS_RE.search(t)
     if m:
         raw = next(g for g in m.groups() if g)
-        out["class_level"] = {"xi": "11", "xii": "12"}.get(raw.lower(), raw)
+        out["class_level"] = ROMAN.get(raw.lower(), raw)
     return {k: v for k, v in out.items() if v}
